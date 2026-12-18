@@ -26,35 +26,32 @@
 
 Tecnologías con las que he trabajado en proyectos académicos y personales, y que sigo aprendiendo.
 
-**Lenguajes de programación**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,dart,cpp" alt="Python, Dart, C++" />
-</p>
-
-**Desarrollo móvil**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />
-</p>
-
-**Desarrollo web** _(en aprendizaje)_
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" />
-</p>
-
-**Bases de datos y servicios backend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" alt="MySQL, PostgreSQL, Supabase" />
-</p>
-
-**Herramientas**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, Visual Studio Code" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <b>Lenguajes de programación</b><br><br>
+      <img src="https://skillicons.dev/icons?i=python,dart,cpp" alt="Python, Dart, C++" />
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>Desarrollo móvil</b><br><br>
+      <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>Desarrollo web <i>(en aprendizaje)</i></b><br><br>
+      <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <b>Bases de datos y servicios backend</b><br><br>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" alt="MySQL, PostgreSQL, Supabase" />
+    </td>
+    <td align="center" width="33%" valign="top">
+      <b>Herramientas</b><br><br>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, Visual Studio Code" />
+    </td>
+  </tr>
+</table>
 
 ---
 
