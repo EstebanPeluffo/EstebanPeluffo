@@ -58,33 +58,6 @@ Tecnologías con las que he trabajado en proyectos académicos y personales, y q
 
 ---
 
-## 🚀 Proyectos destacados
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>📡 FiberRural</h3>
-      <p>Aplicación móvil para reportar y gestionar fallas de conectividad en zonas rurales.</p>
-      <p><b>Flutter · Dart</b></p>
-      <p><a href="https://github.com/EstebanPeluffo/FiberRural">Ver repositorio →</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🐍 Snake</h3>
-      <p>Implementación del clásico juego Snake desarrollada en C++.</p>
-      <p><b>C++</b></p>
-      <p><a href="https://github.com/EstebanPeluffo/snake">Ver repositorio →</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🗓️ Planificador-sencillo</h3>
-      <p>Aplicación para gestionar tareas y practicar estructuras de datos.</p>
-      <p><b>Python</b></p>
-      <p><a href="https://github.com/EstebanPeluffo/Planificador-sencillo">Ver repositorio →</a></p>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 📫 Contacto
 
 - 📧 Correo: [estebanjavierpeluffo@gmail.com](mailto:estebanjavierpeluffo@gmail.com)
