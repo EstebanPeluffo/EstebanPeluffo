@@ -18,7 +18,7 @@
 - 🎓 Estudio **Ingeniería de Sistemas y Computación** en la **UTB**.
 - 💡 Me interesa el **desarrollo de software**, el **desarrollo móvil** y las **tecnologías web**.
 - 🌱 Estoy fortaleciendo mis conocimientos y desarrollando proyectos académicos y personales.
-- 🚧 Actualmente estoy aprendiendo **HTML, CSS y JavaScript**.
+  
 
 ---
 
