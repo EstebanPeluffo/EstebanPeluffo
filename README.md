@@ -85,30 +85,6 @@ Tecnologías con las que he trabajado en proyectos académicos y personales, y q
 
 ---
 
-## 🌐 Mi portafolio
-
-<p align="center">
-  Conoce más sobre mí y mi trabajo en mi página personal, publicada en Vercel.<br><br>
-  <a href="https://portafolio-six-pi-22.vercel.app/"><b>👉 Visitar portafolio</b></a>
-</p>
-
----
-
-## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EstebanPeluffo&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
-    <img alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=EstebanPeluffo&show_icons=true&hide_border=true&theme=default" height="160" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EstebanPeluffo&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9" />
-    <img alt="Lenguajes más utilizados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EstebanPeluffo&layout=compact&hide_border=true&theme=default" height="160" />
-  </picture>
-</p>
-
----
-
 ## 📫 Contacto
 
 - 📧 Correo: [estebanjavierpeluffo@gmail.com](mailto:estebanjavierpeluffo@gmail.com)
